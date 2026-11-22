@@ -33,7 +33,7 @@ header{
     flex: 1;
 }
 /* ------------------------------------------
-Hero section
+HERO SECTION
 ------------------------------------------ */
 .hero{
     display: grid;
@@ -114,7 +114,7 @@ ABOUT SECTION
 .about h1{
     grid-area: header;
     text-align: center;
-    font-size: 50px;
+    font-size: 40px;
     font-weight: bolder;
 }
 .headphones1{
@@ -157,4 +157,140 @@ article .content{
 .content .price{
     font-size: 20px;
     font-weight: bolder;
+}
+/* --------------------------------
+GIFT SECTION
+-------------------------------- */
+.gifts{
+    display: grid;
+    height: 100vh;
+}
+.gifts img,
+.gifts .gift-content{
+    grid-area: 1/1;
+}
+.gifts img{
+    width: 100%;
+    height: 100vh;
+    display: block;
+}
+.gift-content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+    justify-content: end;
+    padding-bottom: 12vh;
+    margin-left: 50px;
+}
+.gift-content h2{
+    font-family:'Helvetica Neue', Helvetica, sans-serif;
+    font-size:55px;
+    font-weight:400;
+    margin: 0;
+    color: #000;
+}
+.gift-content p{
+    font-family:"Helvetica Neue", Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight:400;
+    color: #161616;
+    margin: 0;
+}
+.gift-content .btn-gift{
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-weight:400;
+    font-size: 18px;
+    color: #ffff;
+    background-color: #000;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin:0;
+}
+/* -----------------------------------------
+HOLIDAY SECTION
+-------------------------------------------- */
+.holiday-shopping{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 28% 28% 28%;
+    grid-template-rows: auto;
+    grid-template-areas:
+        "header header header"
+        "sec1 sec2 sec3"
+        "footer footer footer"
+    ;
+    gap: 3%;
+    margin: 0 5%;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 75px;
+}
+.holiday-shopping div{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 2em;
+}
+.holiday-shopping h2{
+    grid-area: header;
+    text-align: center;
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #161616;
+}
+.holiday-shopping .section1{
+    grid-area: sec1;
+}
+.holiday-shopping .section2{
+    grid-area: sec2;
+}
+.holiday-shopping .section3{
+    grid-area: sec3;
+}
+.holiday-shopping div img{
+    display: block;
+    width: 50px;
+    height: 50px;
+}
+.holiday-shopping .holiday-footer{
+    grid-area: footer;
+    align-items: center;
+}
+.holiday-shopping div h3{
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    color: #161616;
+}
+.holiday-shopping div p{
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0; 
+    color: #161616;  
+}
+.holiday-footer button{
+    color:#000;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    border: 2px solid #000;
+    border-radius: 25px;
+    background-color: #ffff;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+/* --------------------------------------
+HERO 2 SECTION
+------------------------------------------ */
+.hero2{
+    display:grid;
+}
+.hero2 img, .hero2 .hero2-content{
+    grid-area:1/1;
 }
